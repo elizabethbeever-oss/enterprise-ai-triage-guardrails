@@ -1,0 +1,15 @@
+{
+  "run_id": "3a532f55ce9f46fcb9f58ad5bf7f2f02",
+  "timestamp_utc": "2026-12-02T13:04:45.887477+00:00",
+  "profile": "lab-support",
+  "mode": "offline_demo",
+  "policy_version": "1.0",
+  "route": "spoken_response",
+  "reason": "approved_template",
+  "classification": {
+    "intent": "order_status",
+    "urgency": "low",
+    "requires_human_escalation": false
+  },
+  "audio_file": "response.mp3"
+}

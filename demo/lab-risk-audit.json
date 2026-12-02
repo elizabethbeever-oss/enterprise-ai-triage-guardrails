@@ -1,0 +1,11 @@
+{
+  "run_id": "dc91c23a68c241fab8e11f283f4e6767",
+  "timestamp_utc": "2026-12-02T13:04:46.240212+00:00",
+  "profile": "lab-support",
+  "mode": "offline_demo",
+  "policy_version": "1.0",
+  "route": "human_review",
+  "reason": "privacy_or_security",
+  "classification": null,
+  "audio_file": null
+}

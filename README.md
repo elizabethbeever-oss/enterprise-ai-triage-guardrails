@@ -1,5 +1,7 @@
 # Enterprise AI support triage
 
+[Watch the 63-second narrated walkthrough](demo/AI_Deployment_Demo_Elizabeth.mp4)
+
 An independent Python portfolio prototype by Elizabeth Beever. It shows when a support assistant can give a routine answer and when a request needs human review. The demo uses fictional messages and produces an audit record for each decision.
 
 ## See the results

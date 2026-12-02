@@ -1,6 +1,6 @@
 # AI assurance framework for enterprise support triage
 
-An original, public-safe portfolio adaptation of governance principles used in project work for Clero. It contains synthetic scenarios and independently written controls. It contains no company materials, customer data or implementation details.
+This note documents the safeguards in an independent portfolio prototype for support triage. The examples are fictional.
 
 | Control | What this prototype shows | Evidence before a live pilot |
 | --- | --- | --- |

@@ -1,0 +1,11 @@
+{
+  "run_id": "8f29eb4dbe18459f90e6273ae8e1e636",
+  "timestamp_utc": "2026-12-02T13:04:45.722028+00:00",
+  "profile": "voice-support",
+  "mode": "offline_demo",
+  "policy_version": "1.0",
+  "route": "human_review",
+  "reason": "privacy_or_security",
+  "classification": null,
+  "audio_file": null
+}
